@@ -1,17 +1,276 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人主页</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="郑旭哲的学术个人主页，厦门大学 MAC 实验室 2025 级硕士生。">
+  <title>郑旭哲 | Academic Homepage</title>
+  <style>
+    :root {
+      --bg: #f4efe7;
+      --panel: rgba(255, 250, 242, 0.9);
+      --panel-strong: #fffaf2;
+      --text: #1f2933;
+      --muted: #5d6672;
+      --line: #d8ccbb;
+      --accent: #0f766e;
+      --accent-2: #8c5a2b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 30%),
+        radial-gradient(circle at top right, rgba(140, 90, 43, 0.14), transparent 24%),
+        linear-gradient(180deg, #f7f2ea 0%, #ede3d1 100%);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.5fr 0.9fr;
+      gap: 20px;
+      align-items: stretch;
+      margin-bottom: 20px;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(31, 41, 51, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .intro {
+      padding: 34px;
+    }
+
+    .eyebrow {
+      color: var(--accent-2);
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.02;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      font-size: 1.08rem;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .chip {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.08);
+      border: 1px solid rgba(15, 118, 110, 0.16);
+      font-size: 0.95rem;
+    }
+
+    .aside {
+      padding: 28px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--panel-strong);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .card h2,
+    .section h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+    }
+
+    .card p,
+    .section p,
+    .section li {
+      margin: 0;
+      line-height: 1.75;
+      color: var(--muted);
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .section {
+      padding: 26px 28px;
+    }
+
+    .section ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .section li + li {
+      margin-top: 10px;
+    }
+
+    .pub-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .pub {
+      padding: 16px 0;
+      border-top: 1px solid rgba(216, 204, 187, 0.8);
+    }
+
+    .pub:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .pub-title {
+      margin: 0 0 6px;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .footer-link {
+      display: inline-flex;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .section-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .intro,
+      .aside,
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <h1>欢迎来到我的 GitHub 主页！</h1>
-    <p>这是一个简单的示例页面。</p>
-    <a href="/quantization/">访问 Quantization 页面</a>
-</body>
+  <main class="shell">
+    <section class="hero">
+      <div class="panel intro">
+        <div class="eyebrow">Academic Homepage</div>
+        <h1>郑旭哲</h1>
+        <p class="subtitle">我是郑旭哲（Xuzhe Zheng），现为厦门大学 MAC 实验室 2025 级硕士生。当前关注高效生成模型与大模型系统优化，重点包括视频生成、推理加速、量化、稀疏注意力以及多模态大模型。</p>
+        <div class="chips">
+          <span class="chip">Video Generation</span>
+          <span class="chip">Inference Acceleration</span>
+          <span class="chip">Quantization</span>
+          <span class="chip">Sparse Attention</span>
+          <span class="chip">Multimodal LLMs</span>
+        </div>
+        <a class="footer-link" href="/quantization/">进入技术博客</a>
+      </div>
 
+      <aside class="panel aside">
+        <div class="card">
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:zhengxuzhe2002@163.com">zhengxuzhe2002@163.com</a></p>
+          <p>Google Scholar: <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ" target="_blank" rel="noreferrer">Profile</a></p>
+        </div>
+        <div class="card">
+          <h2>Affiliation</h2>
+          <p>厦门大学 MAC 实验室</p>
+          <p>2025 级硕士生</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="panel section">
+      <h2>Biography</h2>
+      <p>我的研究兴趣围绕高效智能系统展开，尤其关注如何在尽量保持生成质量与模型能力的前提下，降低视频生成与大模型推理的时间、显存和算力开销。近期工作主要集中在视频生成中的缓存复用、训练后加速策略以及稀疏注意力设计。</p>
+    </section>
+
+    <section class="panel section" style="margin-top:20px;">
+      <h2>Research Interests</h2>
+      <ul>
+        <li>视频生成与生成式建模</li>
+        <li>大模型推理加速与部署优化</li>
+        <li>模型量化与低比特推理</li>
+        <li>稀疏注意力与高效 Transformer</li>
+        <li>多模态大模型</li>
+      </ul>
+    </section>
+
+    <section class="section-grid" style="margin-top:20px;">
+      <div class="panel section">
+        <h2>Education</h2>
+        <p>厦门大学，硕士研究生，2025 级</p>
+      </div>
+      <div class="panel section">
+        <h2>Links</h2>
+        <p><a href="/quantization/">Blog</a></p>
+        <p><a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a></p>
+      </div>
+    </section>
+
+    <section class="panel section" style="margin-top:20px;">
+      <h2>Selected Publications</h2>
+      <div class="pub-list">
+        <div class="pub">
+          <p class="pub-title"><a href="https://arxiv.org/abs/2605.14513" target="_blank" rel="noreferrer">HASTE: Training-Free Video Diffusion Acceleration via Head-Wise Adaptive Sparse Attention</a></p>
+          <p>Xuzhe Zheng, Yuexiao Ma, Jing Xu, Xiawu Zheng, Rongrong Ji, Fei Chao</p>
+          <p>arXiv preprint, 2026</p>
+        </div>
+        <div class="pub">
+          <p class="pub-title"><a href="https://arxiv.org/abs/2602.10825" target="_blank" rel="noreferrer">Flow Caching for Autoregressive Video Generation</a></p>
+          <p>Yuexiao Ma, Xuzhe Zheng, Jing Xu, Xiwei Xu, Feng Ling, Xiawu Zheng, Huafeng Kuang, Huixia Li, Xing Wang, Xuefeng Xiao, Fei Chao, Rongrong Ji</p>
+          <p>ICLR 2026 Poster</p>
+        </div>
+        <div class="pub">
+          <p class="pub-title"><a href="https://arxiv.org/abs/2605.01725" target="_blank" rel="noreferrer">Motion-Aware Caching for Efficient Autoregressive Video Generation</a></p>
+          <p>Jing Xu, Yuexiao Ma, Songwei Liu, Xuzhe Zheng, Shiwei Liu, Chenqian Yan, Xiawu Zheng, Rongrong Ji, Fei Chao, Xing Wang</p>
+          <p>arXiv preprint, 2026</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
 
 </html>

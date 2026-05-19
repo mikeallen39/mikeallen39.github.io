@@ -4,15 +4,15 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+# 郑旭哲
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+厦门大学 MAC 实验室 2025 级硕士生。
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+## 联系方式
 
+- Email: [zhengxuzhe2002@163.com](mailto:zhengxuzhe2002@163.com)
+- Google Scholar: [https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ](https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ)
 
-[jekyll-organization]: https://github.com/jekyll
+## 研究兴趣
+
+视频生成、推理加速、量化、稀疏注意力、多模态大模型。

@@ -3,12 +3,12 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
-title: 我的博客首页
+title: 技术博客
 ---
 
-# 欢迎来到我的技术博客！
+# 欢迎来到郑旭哲的技术博客
 
-这里是关于人工智能、机器学习和深度学习的技术分享平台。以下是最新发布的文章：
+这里记录我在视频生成、推理加速、模型量化、稀疏注意力与多模态大模型等方向上的学习、思考与实践。以下是当前文章列表：
 
 <ul>
   {% for post in site.posts %}
@@ -21,4 +21,8 @@ title: 我的博客首页
 ---
 
 ### 关于我
-我是 [Mike Allen]，一名专注于人工智能和深度学习的研究者。欢迎关注我的博客，了解更多技术干货！
+我是郑旭哲，厦门大学 MAC 实验室 2025 级硕士生。
+
+邮箱：[zhengxuzhe2002@163.com](mailto:zhengxuzhe2002@163.com)
+
+Google Scholar：[https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ](https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ)

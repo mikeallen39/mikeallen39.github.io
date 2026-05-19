@@ -18,16 +18,13 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Quantization
-email: mikeallen39@gmail.com
+title: 郑旭哲
+email: zhengxuzhe2002@163.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  郑旭哲的个人主页与技术博客，记录模型量化等研究与实践。
 baseurl: "/quantization" # the subpath of your site, e.g. /blog
 url: "https://mikeallen39.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  mikeallen39
+github_username: mikeallen39
 
 # Build settings
 theme: minima
