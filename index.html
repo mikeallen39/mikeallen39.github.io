@@ -1,276 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="郑旭哲的学术个人主页，厦门大学 MAC 实验室 2025 级硕士生。">
-  <title>郑旭哲 | Academic Homepage</title>
-  <style>
-    :root {
-      --bg: #f4efe7;
-      --panel: rgba(255, 250, 242, 0.9);
-      --panel-strong: #fffaf2;
-      --text: #1f2933;
-      --muted: #5d6672;
-      --line: #d8ccbb;
-      --accent: #0f766e;
-      --accent-2: #8c5a2b;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 30%),
-        radial-gradient(circle at top right, rgba(140, 90, 43, 0.14), transparent 24%),
-        linear-gradient(180deg, #f7f2ea 0%, #ede3d1 100%);
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .shell {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 32px 20px 56px;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: 1.5fr 0.9fr;
-      gap: 20px;
-      align-items: stretch;
-      margin-bottom: 20px;
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      box-shadow: 0 24px 60px rgba(31, 41, 51, 0.08);
-      backdrop-filter: blur(10px);
-    }
-
-    .intro {
-      padding: 34px;
-    }
-
-    .eyebrow {
-      color: var(--accent-2);
-      font-size: 0.95rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(2.5rem, 6vw, 4.5rem);
-      line-height: 1.02;
-    }
-
-    .subtitle {
-      margin: 0 0 22px;
-      font-size: 1.08rem;
-      line-height: 1.8;
-      color: var(--muted);
-      max-width: 62ch;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .chip {
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: rgba(15, 118, 110, 0.08);
-      border: 1px solid rgba(15, 118, 110, 0.16);
-      font-size: 0.95rem;
-    }
-
-    .aside {
-      padding: 28px;
-      display: grid;
-      gap: 14px;
-    }
-
-    .card {
-      background: var(--panel-strong);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .card h2,
-    .section h2 {
-      margin: 0 0 12px;
-      font-size: 1.2rem;
-    }
-
-    .card p,
-    .section p,
-    .section li {
-      margin: 0;
-      line-height: 1.75;
-      color: var(--muted);
-    }
-
-    .section-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
-
-    .section {
-      padding: 26px 28px;
-    }
-
-    .section ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    .section li + li {
-      margin-top: 10px;
-    }
-
-    .pub-list {
-      display: grid;
-      gap: 14px;
-    }
-
-    .pub {
-      padding: 16px 0;
-      border-top: 1px solid rgba(216, 204, 187, 0.8);
-    }
-
-    .pub:first-child {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    .pub-title {
-      margin: 0 0 6px;
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .footer-link {
-      display: inline-flex;
-      margin-top: 12px;
-    }
-
-    @media (max-width: 900px) {
-      .hero,
-      .section-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .intro,
-      .aside,
-      .section {
-        padding: 22px;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="郑旭哲（Xuzhe Zheng），厦门大学 MAC 实验室硕士研究生，研究视频生成与高效推理。">
+  <title>郑旭哲 · Xuzhe Zheng</title>
+  <link rel="stylesheet" href="assets/xz-site.css">
 </head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="index.html" lang="en">Xuzhe Zheng<span aria-hidden="true">.</span></a>
+    <nav class="site-nav" aria-label="站点导航">
+      <a href="index.html" aria-current="page">主页</a>
+      <a href="#publications">论文</a>
+      <a href="quantization/index.html">技术博客</a>
+    </nav>
+  </header>
 
-<body>
-  <main class="shell">
-    <section class="hero">
-      <div class="panel intro">
-        <div class="eyebrow">Academic Homepage</div>
-        <h1>郑旭哲</h1>
-        <p class="subtitle">我是郑旭哲（Xuzhe Zheng），现为厦门大学 MAC 实验室 2025 级硕士生。当前关注高效生成模型与大模型系统优化，重点包括视频生成、推理加速、量化、稀疏注意力以及多模态大模型。</p>
-        <div class="chips">
-          <span class="chip">Video Generation</span>
-          <span class="chip">Inference Acceleration</span>
-          <span class="chip">Quantization</span>
-          <span class="chip">Sparse Attention</span>
-          <span class="chip">Multimodal LLMs</span>
-        </div>
-        <a class="footer-link" href="/quantization/">进入技术博客</a>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <p class="affiliation">厦门大学 MAC 实验室 · 2025 级硕士研究生</p>
+        <h1 class="name" id="name"><span lang="en">Xuzhe Zheng</span><span class="name-cn">郑旭哲</span></h1>
       </div>
-
-      <aside class="panel aside">
-        <div class="card">
-          <h2>Contact</h2>
-          <p>Email: <a href="mailto:zhengxuzhe2002@163.com">zhengxuzhe2002@163.com</a></p>
-          <p>Google Scholar: <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ" target="_blank" rel="noreferrer">Profile</a></p>
-        </div>
-        <div class="card">
-          <h2>Affiliation</h2>
-          <p>厦门大学 MAC 实验室</p>
-          <p>2025 级硕士生</p>
-        </div>
-      </aside>
-    </section>
-
-    <section class="panel section">
-      <h2>Biography</h2>
-      <p>我的研究兴趣围绕高效智能系统展开，尤其关注如何在尽量保持生成质量与模型能力的前提下，降低视频生成与大模型推理的时间、显存和算力开销。近期工作主要集中在视频生成中的缓存复用、训练后加速策略以及稀疏注意力设计。</p>
-    </section>
-
-    <section class="panel section" style="margin-top:20px;">
-      <h2>Research Interests</h2>
-      <ul>
-        <li>视频生成与生成式建模</li>
-        <li>大模型推理加速与部署优化</li>
-        <li>模型量化与低比特推理</li>
-        <li>稀疏注意力与高效 Transformer</li>
-        <li>多模态大模型</li>
-      </ul>
-    </section>
-
-    <section class="section-grid" style="margin-top:20px;">
-      <div class="panel section">
-        <h2>Education</h2>
-        <p>厦门大学，硕士研究生，2025 级</p>
-      </div>
-      <div class="panel section">
-        <h2>Links</h2>
-        <p><a href="/quantization/">Blog</a></p>
-        <p><a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=PSDSCpwAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a></p>
+      <div>
+        <p class="bio">我研究视频生成与大模型推理加速，近期工作聚焦缓存复用与稀疏注意力。我也关注模型量化、低比特推理和多模态大模型。</p>
+        <ul class="profile-links" aria-label="联系方式与学术主页">
+          <li><a href="mailto:zhengxuzhe2002@163.com">邮箱</a></li>
+          <li><a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=PSDSCpwAAAAJ" lang="en">Google Scholar</a></li>
+          <li><a href="https://github.com/mikeallen39" lang="en">GitHub</a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="panel section" style="margin-top:20px;">
-      <h2>Selected Publications</h2>
-      <div class="pub-list">
-        <div class="pub">
-          <p class="pub-title"><a href="https://arxiv.org/abs/2605.14513" target="_blank" rel="noreferrer">HASTE: Training-Free Video Diffusion Acceleration via Head-Wise Adaptive Sparse Attention</a></p>
-          <p>Xuzhe Zheng, Yuexiao Ma, Jing Xu, Xiawu Zheng, Rongrong Ji, Fei Chao</p>
-          <p>arXiv preprint, 2026</p>
-        </div>
-        <div class="pub">
-          <p class="pub-title"><a href="https://arxiv.org/abs/2602.10825" target="_blank" rel="noreferrer">Flow Caching for Autoregressive Video Generation</a></p>
-          <p>Yuexiao Ma, Xuzhe Zheng, Jing Xu, Xiwei Xu, Feng Ling, Xiawu Zheng, Huafeng Kuang, Huixia Li, Xing Wang, Xuefeng Xiao, Fei Chao, Rongrong Ji</p>
-          <p>ICLR 2026 Poster</p>
-        </div>
-        <div class="pub">
-          <p class="pub-title"><a href="https://arxiv.org/abs/2605.01725" target="_blank" rel="noreferrer">Motion-Aware Caching for Efficient Autoregressive Video Generation</a></p>
-          <p>Jing Xu, Yuexiao Ma, Songwei Liu, Xuzhe Zheng, Shiwei Liu, Chenqian Yan, Xiawu Zheng, Rongrong Ji, Fei Chao, Xing Wang</p>
-          <p>arXiv preprint, 2026</p>
-        </div>
+    <section class="home-section" id="publications" aria-labelledby="publications-heading">
+      <div class="section-heading">
+        <h2 id="publications-heading">代表作</h2>
+        <a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=PSDSCpwAAAAJ" lang="en">Google Scholar</a>
       </div>
+      <article class="paper">
+        <a class="paper-image paper-diagram" href="https://arxiv.org/abs/2605.14513" aria-label="阅读 HEART 论文"><img src="assets/research/heart.webp" alt="HEART 的掩码复用和阈值校准方法图" width="650" height="218" loading="lazy"></a>
+        <div>
+          <p class="venue" lang="en">arXiv · 2026</p>
+          <h3 lang="en"><a href="https://arxiv.org/abs/2605.14513">HEART: Exploiting Head Heterogeneity in Sparse Attention for Video Diffusion</a></h3>
+          <p class="authors" lang="en"><strong>Xuzhe Zheng</strong>, Yuexiao Ma, Jing Xu, Xiawu Zheng, Rongrong Ji, Fei Chao</p>
+          <p class="paper-summary">按头决定何时刷新稀疏掩码，并在给定稀疏度预算下为各头校准阈值。</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2605.14513" aria-label="HEART 的 arXiv 页面">arXiv</a></p>
+        </div>
+      </article>
+      <article class="paper">
+        <a class="paper-image paper-diagram" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/85dc8f85ff978b9c606d3b2f5b0da69a-Abstract-Conference.html" aria-label="阅读 FlowCache 论文"><img src="assets/research/flowcache.webp" alt="FlowCache 按视频片段决定计算或复用的示意图" width="460" height="250" loading="lazy"></a>
+        <div>
+          <p class="venue" lang="en">ICLR 2026 · Poster</p>
+          <h3 lang="en"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/85dc8f85ff978b9c606d3b2f5b0da69a-Abstract-Conference.html">Flow Caching for Autoregressive Video Generation</a></h3>
+          <p class="authors" lang="en">Yuexiao Ma, <strong>Xuzhe Zheng</strong>, Jing Xu, Xiwei Xu, Feng Ling, Xiawu Zheng, Huafeng Kuang, Huixia Li, Xing Wang, Xuefeng Xiao, Fei Chao, Rongrong Ji</p>
+          <p class="paper-summary">按视频片段决定是否复用计算结果，并压缩 KV 缓存以控制显存占用。</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2602.10825" aria-label="FlowCache 的 arXiv 页面">arXiv</a><a href="https://github.com/mikeallen39/FlowCache" aria-label="FlowCache 源代码">代码</a></p>
+        </div>
+      </article>
+      <article class="paper">
+        <a class="paper-image paper-diagram" href="https://proceedings.mlr.press/v306/xu26an.html" aria-label="阅读 MotionCache 论文"><img src="assets/research/motioncache.webp" alt="MotionCache 的运动热图和块内 token 更新示意图" width="510" height="290" loading="lazy"></a>
+        <div>
+          <p class="venue" lang="en">ICML 2026</p>
+          <h3 lang="en"><a href="https://proceedings.mlr.press/v306/xu26an.html">Motion-Aware Caching for Efficient Autoregressive Video Generation</a></h3>
+          <p class="authors" lang="en">Jing Xu, Yuexiao Ma, <strong>Xuzhe Zheng</strong>, Xing Wang, Shiwei Liu, Chenqian Yan, Xiawu Zheng, Rongrong Ji, Fei Chao, Songwei Liu</p>
+          <p class="paper-summary">根据帧间变化估计运动强度，动态调整各 token 的缓存更新频率。</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2605.01725" aria-label="MotionCache 的 arXiv 页面">arXiv</a><a href="https://github.com/MAC-AutoML/MotionCache" aria-label="MotionCache 源代码">代码</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="home-section home-writing" aria-labelledby="writing-heading">
+      <div class="section-heading">
+        <h2 id="writing-heading">技术博客</h2>
+        <a href="quantization/index.html">查看索引</a>
+      </div>
+      <a class="writing-link" href="https://mikeallen39.github.io/open-facetattn-blog/article.html" lang="en">FacetAttn: Query-Conditioned Value Compensation for High-Sparsity Video Attention</a>
     </section>
   </main>
-</body>
 
+  <footer class="site-footer wrap"><span>郑旭哲</span><a href="#top">返回顶部</a></footer>
+</body>
 </html>
